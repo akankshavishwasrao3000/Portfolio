@@ -3,400 +3,1207 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Akanksha Vishwasrao | Python Backend Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <title>Akanksha Vishwasrao | Python Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Akanksha Ramesh Vishwasrao — Python Full Stack Developer specializing in Python, Django, Flask, React.js, REST APIs, MySQL, and practical AI integrations." />
+  <meta name="keywords" content="Akanksha Vishwasrao, Python Full Stack Developer, Django Developer, Flask Developer, Backend Developer, Python Developer Pune" />
+  <meta name="author" content="Akanksha Ramesh Vishwasrao" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Akanksha Vishwasrao | Python Full Stack Developer" />
+  <meta property="og:description" content="Building practical web applications with Python, Django, Flask, and modern frontend technologies." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://github.com/akankshavishwasrao3000/Portfolio" />
+  <meta property="og:image" content="assets/profile.jpeg" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <canvas id="star-canvas"></canvas>
+  <!-- Ambient Cinematic Background Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
- 
-  <nav id="navbar">
-    <div class="nav-logo">AV<span class="dot">.</span></div>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#internships">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
+  <!-- Global Subtle Grid Overlay -->
+  <div class="cinematic-grid-bg" aria-hidden="true"></div>
 
+  <!-- Navigation Bar -->
+  <header>
+    <nav id="navbar" aria-label="Main Navigation">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo" aria-label="Home">
+          <span class="logo-symbol">&lt;</span>AV<span class="logo-dot">.</span><span class="logo-symbol">/&gt;</span>
+        </a>
 
-  <section id="hero">
-    <div class="hero-bg-grid"></div>
-    <div class="hero-content">
-      <div class="profile-wrapper">
-        <div class="profile-ring"></div>
-        <div class="profile-glow"></div>
-        <div class="profile-circle">
-          <img src="assets/profile.jpeg" alt="Akanksha Vishwasrao" class="profile-img" />
+        <div class="nav-menu-wrapper" id="nav-menu-wrapper">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#hero" class="nav-link active"><span class="nav-idx">00</span> Home</a></li>
+            <li><a href="#about" class="nav-link"><span class="nav-idx">01</span> About</a></li>
+            <li><a href="#skills" class="nav-link"><span class="nav-idx">02</span> Skills</a></li>
+            <li><a href="#projects" class="nav-link"><span class="nav-idx">03</span> Projects</a></li>
+            <li><a href="#experience" class="nav-link"><span class="nav-idx">04</span> Experience</a></li>
+            <li><a href="#education" class="nav-link"><span class="nav-idx">05</span> Education</a></li>
+            <li><a href="#contact" class="nav-link"><span class="nav-idx">06</span> Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-actions">
+          <a href="https://github.com/akankshavishwasrao3000" target="_blank" rel="noopener noreferrer" class="nav-icon-link" aria-label="GitHub Profile">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/akanksha-vishwasrao-3722b7343/" target="_blank" rel="noopener noreferrer" class="nav-icon-link" aria-label="LinkedIn Profile">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
         </div>
       </div>
+    </nav>
+  </header>
 
-      <div class="hero-text">
-        <p class="hero-greeting">Hello, I'm</p>
-        <h1 class="hero-name">Akanksha <span class="highlight">Vishwasrao</span></h1>
-        <div class="typed-wrapper">
-          <span class="typed-label" id="typed-label"></span><span class="cursor">|</span>
+  <main>
+    <!-- ================================================== -->
+    <!-- SCENE 01 — CINEMATIC HERO                          -->
+    <!-- ================================================== -->
+    <section id="hero" class="scene hero-scene" aria-label="Introduction Scene">
+      <div class="container hero-container">
+        <!-- Terminal / Boot Indicator -->
+        <div class="system-status-badge">
+          <span class="status-pulse"></span>
+          <span class="status-text">SYSTEM READY // INITIALIZING PORTFOLIO</span>
         </div>
-        <p class="hero-bio">Full Stack Python Developer | AI Enthusiast <br><br>
 
-Building Real-World Web Applications, Backend Systems, and AI-Powered Solutions with Python and Modern Web Technologies.
-</p>
-        <div class="hero-btns">
-          <a href="#projects" class="btn btn-primary"><i class="fas fa-code"></i> View Projects</a>
-          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Get in Touch</a>
+        <div class="hero-layout">
+          <!-- Profile Visual with Amber Ring -->
+          <div class="hero-visual">
+            <div class="profile-frame">
+              <div class="ambient-glow" aria-hidden="true"></div>
+              <div class="amber-orbit" aria-hidden="true"></div>
+              <div class="profile-circle">
+                <img src="assets/profile.jpeg" alt="Akanksha Ramesh Vishwasrao" class="profile-photo" width="220" height="220" />
+              </div>
+              <div class="status-tag">
+                <i class="fas fa-terminal"></i>
+                <span>Open for Opportunities</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Identity & Content -->
+          <div class="hero-info">
+            <span class="scene-callout">SCENE 01 // INTRODUCTION</span>
+            <h1 class="hero-name">
+              AKANKSHA <span class="highlight">VISHWASRAO</span>
+            </h1>
+
+            <div class="hero-title-badge">
+              <span class="bracket">[</span>
+              <span class="role-text" id="typed-label">Python Full Stack Developer</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+              <span class="bracket">]</span>
+            </div>
+
+            <p class="hero-statement">
+              Building practical web applications with Python, Django, Flask and modern frontend technologies.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-amber">
+                <span>View Projects</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                <span>Contact Me</span>
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+
+            <div class="hero-quick-meta">
+              <a href="https://github.com/akankshavishwasrao3000" target="_blank" rel="noopener noreferrer" class="meta-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+                <span>github/akankshavishwasrao3000</span>
+              </a>
+              <a href="https://www.linkedin.com/in/akanksha-vishwasrao-3722b7343/" target="_blank" rel="noopener noreferrer" class="meta-link" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+                <span>linkedin/akanksha-vishwasrao</span>
+              </a>
+            </div>
+          </div>
         </div>
-        <div class="hero-socials">
-          <a href="https://github.com/akankshavishwasrao3000" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/akanksha-vishwasrao-3722b7343/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-          <a href="mailto:akankshavishwasrao3000@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+
+        <!-- Subtle Scroll Down Indicator -->
+        <a href="#about" class="scroll-scene-indicator" aria-label="Scroll to Scene 02 About Me">
+          <span class="scroll-label">EXPLORE SCENE</span>
+          <div class="scroll-mouse">
+            <span class="scroll-wheel"></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- SCENE 02 — ABOUT ME                                -->
+    <!-- ================================================== -->
+    <section id="about" class="scene about-scene" aria-label="About Me Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">01</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 02 // PROFILE & DIRECTION</span>
+            <h2>ABOUT <span class="highlight">ME</span></h2>
+          </div>
+        </div>
+
+        <div class="about-lead reveal">
+          <p>
+            I am a Python Full Stack Developer and Computer Engineering graduate with a strong foundation in backend architecture, relational database management, and web application development. I prioritize building realistic, reliable, and clean software solutions that solve tangible user problems.
+          </p>
+        </div>
+
+        <!-- 4 Visual Modular Blocks -->
+        <div class="about-grid">
+          <div class="about-block glass reveal">
+            <div class="block-header">
+              <span class="block-idx">01</span>
+              <div class="block-icon"><i class="fas fa-user-astronaut"></i></div>
+            </div>
+            <h3>WHO I AM</h3>
+            <p>
+              A B.E. Computer Engineering graduate from Sahyadri Valley College of Engineering &amp; Technology (2022–2026) with First Class with Distinction, focused on becoming a dependable Python Full Stack Developer.
+            </p>
+          </div>
+
+          <div class="about-block glass reveal">
+            <div class="block-header">
+              <span class="block-idx">02</span>
+              <div class="block-icon"><i class="fas fa-layer-group"></i></div>
+            </div>
+            <h3>WHAT I BUILD</h3>
+            <p>
+              Robust server-side applications using Django and Flask, RESTful APIs, database-driven workflows with MySQL, and responsive frontend interfaces built with JavaScript, HTML, and CSS.
+            </p>
+          </div>
+
+          <div class="about-block glass reveal">
+            <div class="block-header">
+              <span class="block-idx">03</span>
+              <div class="block-icon"><i class="fas fa-brain"></i></div>
+            </div>
+            <h3>WHAT I ENJOY</h3>
+            <p>
+              Architecting relational data schemas, debugging backend logic, integrating AI inference APIs into useful web workflows, and writing clean, maintainable code that delivers practical utility.
+            </p>
+          </div>
+
+          <div class="about-block glass reveal">
+            <div class="block-header">
+              <span class="block-idx">04</span>
+              <div class="block-icon"><i class="fas fa-compass"></i></div>
+            </div>
+            <h3>WHAT I AM LEARNING</h3>
+            <p>
+              Advancing full-stack integration practices, cloud fundamentals (AWS fundamentals and Docker), and prompt engineering with cutting-edge LLM endpoints like Groq and OpenRouter.
+            </p>
+          </div>
+        </div>
+
+        <!-- Realistic Professional Anchor Card -->
+        <div class="about-summary-panel glass reveal">
+          <div class="summary-col">
+            <span class="summary-label">CURRENT ROLE</span>
+            <span class="summary-value highlight">Python Full Stack Developer</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-col">
+            <span class="summary-label">EDUCATION</span>
+            <span class="summary-value">B.E. Computer Engineering (2022–2026)</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-col">
+            <span class="summary-label">ACADEMIC HONORS</span>
+            <span class="summary-value">First Class with Distinction</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-col">
+            <span class="summary-label">CORE FOCUS</span>
+            <span class="summary-value">Web Apps · REST APIs · AI Integration</span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="scroll-hint"><span></span></div>
-  </section>
+    </section>
 
- 
-  <section id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Get to know me</span>
-        <h2>About <span class="highlight">Me</span></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-card glass">
-          <div class="about-icon"><i class="fas fa-code"></i></div>
-          <h3>Backend Specialist</h3>
-          <p>Specializing in Django and Flask, I build secure, scalable server-side applications with clean REST APIs and database integration.</p>
+    <!-- ================================================== -->
+    <!-- SCENE 03 — TECH STACK                              -->
+    <!-- ================================================== -->
+    <section id="skills" class="scene skills-scene" aria-label="Technology Stack Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">02</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 03 // TECHNICAL TOOLKIT</span>
+            <h2>TECH <span class="highlight">STACK</span></h2>
+          </div>
         </div>
-        <div class="about-card glass">
-          <div class="about-icon"><i class="fas fa-robot"></i></div>
-          <h3>AI Enthusiast</h3>
-          <p>I integrate Generative AI and chatbot automation into real-world apps — from expense trackers to travel planners and service bots.</p>
-        </div>
-        <div class="about-card glass">
-          <div class="about-icon"><i class="fas fa-puzzle-piece"></i></div>
-          <h3>Problem Solver</h3>
-          <p>From debugging tricky logic to optimizing database queries, I enjoy the process of turning complexity into clean, reusable code.</p>
-        </div>
-      </div>
-      <div class="about-summary glass">
-        <p>
-       I'm a Python Backend Developer and Computer Engineering graduate with practical experience in Django, Flask, REST APIs, MySQL, and Generative AI integration. I have built real-world applications including business management systems, AI-powered finance tools, and intelligent travel planning solutions. I am passionate about building scalable software and contributing to innovative development teams.
 
+        <p class="section-intro reveal">
+          Explore technologies across backend, frontend, database, API tooling, cloud deployment, and AI integrations. Hover or tap any technology card to view its specific practical usage in my projects.
         </p>
-        <div class="about-stats">
-          <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Real Projects</span></div>
-          <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Certifications</span></div>
-          <div class="stat"><span class="stat-num">2</span><span class="stat-label">AI Internships</span></div>
-          <div class="stat"><span class="stat-num">2026</span><span class="stat-label">Graduated</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-
-  <section id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">What I work with</span>
-        <h2>Technical <span class="highlight">Skills</span></h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-category glass">
-          <h3><i class="fas fa-server"></i> Backend</h3>
-          <div class="skill-pills">
-            <span class="pill active">Python</span>
-            <span class="pill active">Django</span>
-            <span class="pill active">Flask</span>
-            <span class="pill">Django REST Framework</span>
-            <span class="pill">REST APIs</span>
-            <span class="pill">JWT Auth</span>
-          </div>
-        </div>
-        <div class="skill-category glass">
-          <h3><i class="fas fa-brain"></i> AI & Automation</h3>
-          <div class="skill-pills">
-            <span class="pill active">Generative AI</span>
-            <span class="pill active">AI Chatbots</span>
-            <span class="pill">OpenRouter API</span>
-            <span class="pill">Prompt Engineering</span>
-            <span class="pill">Streamlit</span>
-          </div>
-        </div>
-        <div class="skill-category glass">
-          <h3><i class="fas fa-globe"></i> Frontend</h3>
-          <div class="skill-pills">
-            <span class="pill active">HTML</span>
-            <span class="pill active">CSS</span>
-            <span class="pill active">JavaScript</span>
-            <span class="pill">Bootstrap</span>
-            <span class="pill">Chart.js</span>
-          </div>
-        </div>
-        <div class="skill-category glass">
-          <h3><i class="fas fa-database"></i> Database & Tools</h3>
-          <div class="skill-pills">
-            <span class="pill active">MySQL</span>
-            <span class="pill active">SQL</span>
-            <span class="pill active">Git & GitHub</span>
-            <span class="pill">Docker</span>
-            <span class="pill">Postman</span>
-            <span class="pill">GitHub Actions</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="skill-bars glass">
-        <h3>Proficiency</h3>
-        <div class="bar-list">
-          <div class="bar-item"><span>Python</span><div class="bar-track"><div class="bar-fill" data-pct="92"></div></div><span class="bar-pct">92%</span></div>
-          <div class="bar-item"><span>Django / DRF</span><div class="bar-track"><div class="bar-fill" data-pct="80"></div></div><span class="bar-pct">80%</span></div>
-          <div class="bar-item"><span>Flask</span><div class="bar-track"><div class="bar-fill" data-pct="78"></div></div><span class="bar-pct">78%</span></div>
-          <div class="bar-item"><span>MySQL / SQL</span><div class="bar-track"><div class="bar-fill" data-pct="75"></div></div><span class="bar-pct">75%</span></div>
-          <div class="bar-item"><span>AI / Chatbot Dev</span><div class="bar-track"><div class="bar-fill" data-pct="72"></div></div><span class="bar-pct">72%</span></div>
-          <div class="bar-item"><span>HTML / CSS / JS</span><div class="bar-track"><div class="bar-fill" data-pct="70"></div></div><span class="bar-pct">70%</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">What I've built</span>
-        <h2>Featured <span class="highlight">Projects</span></h2>
-      </div>
-      <div class="projects-grid">
-
-        <div class="project-card glass reveal">
-          <div class="project-preview p1">
-            <div class="preview-mockup">
-              <div class="mock-bar"><span></span><span></span><span></span></div>
-              <img src="assets/ramesh-kitchen-mixer.jpg" alt="Ramesh Kitchen Mixer Service homepage" class="preview-shot" />
-              <div class="mock-label">Business Management System</div>
+        <!-- Tech Categories Grid -->
+        <div class="tech-categories-grid">
+          <!-- Backend Category -->
+          <div class="tech-category-card glass reveal">
+            <div class="category-header">
+              <div class="category-icon"><i class="fas fa-server"></i></div>
+              <h3>BACKEND</h3>
+            </div>
+            <div class="tech-pill-group">
+              <button type="button" class="tech-pill active" data-name="Python" data-usage="Primary backend language used across all web services, data pipelines, automation scripts, and REST APIs.">
+                <span>Python</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Django" data-usage="Used in Ramesh Business Website: Full-stack MVC architecture, ORM database modeling, authentication, and custom admin workflows.">
+                <span>Django</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Flask" data-usage="Used in NOVA Expense Tracker: Built a lightweight REST API backend with modular routing and JWT authentication.">
+                <span>Flask</span>
+              </button>
             </div>
           </div>
-          <div class="project-info">
-            <div class="project-num">01</div>
-            <h3>Ramesh Kitchen Mixer Service</h3>
-            <p>Full-stack Django + MySQL platform for a local repair business — real-time order tracking, custom admin panel, WhatsApp notifications, and a rule-based chatbot for 24/7 customer support.</p>
-            <div class="project-tags">
-              <span>Django</span><span>MySQL</span><span>WhatsApp API</span><span>Chatbot</span>
+
+          <!-- Frontend Category -->
+          <div class="tech-category-card glass reveal">
+            <div class="category-header">
+              <div class="category-icon"><i class="fas fa-laptop-code"></i></div>
+              <h3>FRONTEND</h3>
             </div>
-            <div class="project-links">
-              <a href="https://github.com/akankshavishwasrao3000/Ramesh-Kitchen-Mixer-service" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
+            <div class="tech-pill-group">
+              <button type="button" class="tech-pill" data-name="HTML5" data-usage="Semantic structure, SEO optimization, and accessible document hierarchy across all portfolio projects.">
+                <span>HTML</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="CSS3" data-usage="Responsive design, Flexbox, CSS Grid layouts, keyframe animations, and custom cinematic dark themes.">
+                <span>CSS</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="JavaScript" data-usage="Vanilla JS DOM manipulation, asynchronous Fetch API calls, and dynamic user interface state handling.">
+                <span>JavaScript</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="React.js" data-usage="Used in NOVA Expense Tracker: Component-based state architecture, interactive analytics rendering, and responsive UI.">
+                <span>React.js</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Bootstrap" data-usage="Used in Ramesh Business Website: Responsive grid layout, modals, and consistent mobile-friendly navigation.">
+                <span>Bootstrap</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Tailwind CSS" data-usage="Utility-first styling for clean, rapid frontend UI prototyping with minimal custom CSS overhead.">
+                <span>Tailwind CSS</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Database Category -->
+          <div class="tech-category-card glass reveal">
+            <div class="category-header">
+              <div class="category-icon"><i class="fas fa-database"></i></div>
+              <h3>DATABASE</h3>
+            </div>
+            <div class="tech-pill-group">
+              <button type="button" class="tech-pill" data-name="MySQL" data-usage="Production relational database management used in Ramesh Business Website and NOVA Expense Tracker with structured schema design.">
+                <span>MySQL</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="SQL" data-usage="Complex querying, foreign key constraints, joins, indexing, and transactional integrity.">
+                <span>SQL</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="SQLite" data-usage="Lightweight relational database utilized for local development, testing, and rapid prototyping.">
+                <span>SQLite</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- API / Tools Category -->
+          <div class="tech-category-card glass reveal">
+            <div class="category-header">
+              <div class="category-icon"><i class="fas fa-tools"></i></div>
+              <h3>API / TOOLS</h3>
+            </div>
+            <div class="tech-pill-group">
+              <button type="button" class="tech-pill" data-name="REST APIs" data-usage="Designed JSON-based endpoints, CRUD operations, error status handling, and token-based headers.">
+                <span>REST APIs</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="DRF" data-usage="Django REST Framework for robust serialization, viewsets, and secure endpoint authentication.">
+                <span>DRF</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Postman" data-usage="API endpoint testing, verifying HTTP payloads, headers, query parameters, and JSON response formats.">
+                <span>Postman</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Git" data-usage="Source control management, commit discipline, branching, and repository version tracking.">
+                <span>Git</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="GitHub" data-usage="Remote repository collaboration, open-source project management, and deployment integration.">
+                <span>GitHub</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Deployment Category -->
+          <div class="tech-category-card glass reveal">
+            <div class="category-header">
+              <div class="category-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <h3>DEPLOYMENT</h3>
+            </div>
+            <div class="tech-pill-group">
+              <button type="button" class="tech-pill" data-name="Docker" data-usage="Containerizing backend applications with Dockerfile definitions for consistent execution across environments.">
+                <span>Docker</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="AWS Fundamentals" data-usage="Understanding cloud fundamentals including compute (EC2), storage (S3), and deployment networking concepts.">
+                <span>AWS Fundamentals</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Railway" data-usage="Deploying Python backend services and relational databases with continuous Git-based automation.">
+                <span>Railway</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Render" data-usage="Hosting live Python web apps, Flask backends, and background workers with environment variable management.">
+                <span>Render</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Vercel" data-usage="Fast global deployment for static web projects, frontend assets, and documentation.">
+                <span>Vercel</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- AI Category -->
+          <div class="tech-category-card glass reveal">
+            <div class="category-header">
+              <div class="category-icon"><i class="fas fa-robot"></i></div>
+              <h3>AI INTEGRATION</h3>
+            </div>
+            <div class="tech-pill-group">
+              <button type="button" class="tech-pill" data-name="Generative AI" data-usage="Integrating LLM intelligence into real-world tools for natural language assistance and automated synthesis.">
+                <span>Generative AI</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="AI API Integration" data-usage="Securely integrating third-party AI APIs into web backends with prompt validation and error handling.">
+                <span>AI API Integration</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Chatbot Development" data-usage="Engineered custom chat interfaces for business customer support and finance analytics.">
+                <span>Chatbot Development</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Prompt Engineering" data-usage="Crafting structured system prompts with few-shot context to ensure reliable, structured AI outputs.">
+                <span>Prompt Engineering</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="OpenRouter API" data-usage="Used in AI Travel Planner: Accessed top-tier LLM endpoints for budget-conscious student itineraries.">
+                <span>OpenRouter API</span>
+              </button>
+              <button type="button" class="tech-pill" data-name="Groq API" data-usage="Used in NOVA Expense Tracker: Ultra-low latency LPU inference for real-time conversational expense guidance.">
+                <span>Groq API</span>
+              </button>
             </div>
           </div>
         </div>
 
-        <div class="project-card glass reveal">
-          <div class="project-preview p2">
-            <div class="preview-mockup">
-              <div class="mock-bar"><span></span><span></span><span></span></div>
-              <img src="assets/expense-tracker.png" alt="AI Expense Tracker dashboard" class="preview-shot" />
-              <div class="mock-label">AI Expense Dashboard</div>
-            </div>
+        <!-- Dynamic Context Box on Hover/Click -->
+        <div class="tech-context-panel glass reveal" id="tech-context-box">
+          <div class="context-indicator">
+            <i class="fas fa-info-circle highlight"></i>
+            <span class="context-title" id="context-tech-name">PYTHON</span>
           </div>
-          <div class="project-info">
-            <div class="project-num">02</div>
-            <h3>AI-Based Expense Tracker</h3>
-            <p>Flask REST API backend with JWT auth, an AI chatbot assistant for voice/text expense commands, real-time Chart.js dashboards, and speech-to-text via Web Speech API.</p>
-            <div class="project-tags">
-              <span>Flask</span><span>JWT</span><span>AI Chatbot</span><span>Chart.js</span><span>Voice</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/akankshavishwasrao3000/Expense-Tracker" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card glass reveal">
-          <div class="project-preview p3">
-            <div class="preview-mockup">
-              <div class="mock-bar"><span></span><span></span><span></span></div>
-              <img src="assets/ai-travel-planner.png" alt="AI Travel Planner for Students homepage" class="preview-shot" />
-              <div class="mock-label">AI Travel Planner</div>
-            </div>
-          </div>
-          <div class="project-info">
-            <div class="project-num">03</div>
-            <h3>AI Travel Planner for Students</h3>
-            <p>Streamlit app powered by OpenRouter Generative AI — generates personalized travel itineraries (destinations, budget, food, transport, safety) with PDF export via FPDF.</p>
-            <div class="project-tags">
-              <span>Streamlit</span><span>OpenRouter API</span><span>GenAI</span><span>FPDF</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/akankshavishwasrao3000/AI-Travel-Planner" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <section id="internships">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Professional experience</span>
-        <h2>Internships & <span class="highlight">Certifications</span></h2>
-      </div>
-      <div class="exp-timeline">
-        <div class="exp-item glass reveal">
-          <div class="exp-icon ai"><i class="fas fa-brain"></i></div>
-          <div class="exp-body">
-            <div class="exp-period">Jan 2026 – Feb 2026</div>
-            <h3>AI & ML Internship</h3>
-            <span class="exp-company">IBM SkillsBuild</span>
-            <p>Hands-on internship covering Artificial Intelligence and Machine Learning fundamentals, IBM tools, and applied AI workflows.</p>
-            <span class="exp-badge intern">Internship</span>
-          </div>
-        </div>
-
-        <div class="exp-item glass reveal">
-          <div class="exp-icon py"><i class="fab fa-python"></i></div>
-          <div class="exp-body">
-            <div class="exp-period">Dec 2024 – Jan 2025</div>
-            <h3>Python Development Internship</h3>
-            <span class="exp-company">Main Flow Services and Technologies Pvt. Ltd.</span>
-            <p>Worked on Python development tasks, building backend logic and sharpening practical programming skills in a professional environment.</p>
-            <span class="exp-badge intern">Internship</span>
-          </div>
-        </div>
-
-        <div class="exp-item glass reveal">
-          <div class="exp-icon cert"><i class="fas fa-certificate"></i></div>
-          <div class="exp-body">
-            <div class="exp-period">2023</div>
-            <h3>Career Edge Program</h3>
-            <span class="exp-company">TCS iON</span>
-            <p>Completed career readiness training covering communication, professional skills, and industry-oriented soft skills development.</p>
-            <span class="exp-badge cert">Certification</span>
-          </div>
-        </div>
-
-        <div class="exp-item glass reveal">
-          <div class="exp-icon cert"><i class="fab fa-python"></i></div>
-          <div class="exp-body">
-            <div class="exp-period">2023</div>
-            <h3>Python Certification</h3>
-            <span class="exp-company">GUVI</span>
-            <p>Certified Python programming course covering core language features, data structures, and practical scripting applications.</p>
-            <span class="exp-badge cert">Certification</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Academic background</span>
-        <h2><span class="highlight">Education</span></h2>
-      </div>
-      <div class="edu-card glass reveal">
-        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-        <div class="edu-body">
-          <span class="edu-year">2022 – 2026</span>
-          <h3>Bachelor of Engineering — Computer Engineering</h3>
-          <p class="edu-inst">Sahyadri Valley College of Engineering & Technology, Rajuri, Pune</p>
-          <p>Studying core computer engineering concepts alongside practical software development, with a focus on backend systems and AI integration.</p>
-          <div class="edu-tags">
-            <span>Python</span><span>Data Structures</span><span>DBMS</span><span>Web Dev</span><span>AI/ML</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="github-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Open source</span>
-        <h2>GitHub <span class="highlight">Activity</span></h2>
-      </div>
-      <div class="github-card glass reveal">
-        <div class="github-header">
-          <i class="fab fa-github github-big-icon"></i>
-          <div>
-            <h3>akankshavishwasrao3000</h3>
-            <p>Building in public — backend tools, AI integrations, and real-world projects</p>
-          </div>
-        </div>
-        <div class="github-grid">
-          <div class="gh-repo glass-sm">
-            <i class="fab fa-github"></i>
-            <div>
-              <h4>Ramesh-Kitchen-Mixer-service</h4>
-              <p>Django · MySQL · Business App</p>
-            </div>
-            <a href="https://github.com/akankshavishwasrao3000/Ramesh-Kitchen-Mixer-service" target="_blank" class="gh-link">→</a>
-          </div>
-          <div class="gh-repo glass-sm">
-            <i class="fab fa-github"></i>
-            <div>
-              <h4>Expense-Tracker</h4>
-              <p>Flask · AI Chatbot · Voice Commands</p>
-            </div>
-            <a href="https://github.com/akankshavishwasrao3000/Expense-Tracker" target="_blank" class="gh-link">→</a>
-          </div>
-          <div class="gh-repo glass-sm">
-            <i class="fab fa-github"></i>
-            <div>
-              <h4>AI-Travel-Planner</h4>
-              <p>Streamlit · OpenRouter GenAI · FPDF</p>
-            </div>
-            <a href="https://github.com/akankshavishwasrao3000/AI-Travel-Planner" target="_blank" class="gh-link">→</a>
-          </div>
-        </div>
-        <a href="https://github.com/akankshavishwasrao3000" target="_blank" class="btn btn-outline" style="margin-top:1.5rem"><i class="fab fa-github"></i> View GitHub Profile</a>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Let's connect</span>
-        <h2>Get in <span class="highlight">Touch</span></h2>
-      </div>
-      <div class="contact-simple glass reveal">
-        <div class="contact-simple-img">
-          <img src="assets/profile.jpeg" alt="Akanksha Vishwasrao" />
-        </div>
-        <h3>Akanksha Vishwasrao</h3>
-        <p>Open to backend development opportunities, AI/ML roles, and freelance projects.</p>
-        <div class="contact-simple-links">
-          <a href="https://github.com/akankshavishwasrao3000" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
-          <a href="https://www.linkedin.com/in/akanksha-vishwasrao-3722b7343/" target="_blank" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
-          <a href="mailto:akankshavishwasrao3000@gmail.com" class="btn btn-primary"><i class="fas fa-envelope"></i> akankshavishwasrao3000@gmail.com</a>
+          <p class="context-detail" id="context-tech-detail">
+            Primary backend language used across all web services, data pipelines, automation scripts, and REST APIs.
+          </p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
- 
+    <!-- ================================================== -->
+    <!-- SCENE 04 — PROJECT LAB                             -->
+    <!-- ================================================== -->
+    <section id="projects" class="scene projects-scene" aria-label="Featured Projects Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">03</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 04 // PRACTICAL IMPLEMENTATIONS</span>
+            <h2>SELECTED <span class="highlight">PROJECTS</span></h2>
+          </div>
+        </div>
+
+        <p class="section-intro reveal">
+          Detailed case studies of functional web applications featuring full-stack architecture, animated data flows, and real-world utility.
+        </p>
+
+        <!-- Project Cases Container -->
+        <div class="project-cases-stack">
+
+          <!-- PROJECT 01: NOVA EXPENSE TRACKER (FLAGSHIP) -->
+          <article class="project-case glass reveal" id="project-nova">
+            <div class="case-header">
+              <div class="case-badge-row">
+                <span class="case-flagship-badge"><i class="fas fa-star"></i> FLAGSHIP PROJECT</span>
+                <span class="case-number">01</span>
+              </div>
+              <h3 class="case-title">AI-Based NOVA Expense Tracker with Chatbot Automation</h3>
+              <p class="case-subtitle">
+                Full-Stack Personal Finance &amp; Expense Management Platform with Real-Time AI Assistance
+              </p>
+            </div>
+
+            <div class="case-body">
+              <!-- Visual Mockup Column -->
+              <div class="case-visual">
+                <div class="browser-chrome">
+                  <div class="chrome-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-yellow"></span>
+                    <span class="dot-green"></span>
+                  </div>
+                  <span class="chrome-address">nova-expense-tracker.app // dashboard</span>
+                </div>
+                <div class="visual-img-wrap">
+                  <img src="assets/expense-tracker.png" alt="AI-Based NOVA Expense Tracker Dashboard interface" class="case-img" loading="lazy" width="600" height="340" />
+                </div>
+              </div>
+
+              <!-- Details Column -->
+              <div class="case-details">
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-bullseye highlight"></i> Problem Statement</h4>
+                  <p class="detail-desc">
+                    Managing personal finances manually often results in missed entries and poor budget visibility. NOVA provides a centralized dashboard combining structured CRUD expense tracking with instant, voice-enabled AI analysis powered by the Groq API.
+                  </p>
+                </div>
+
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-code highlight"></i> Tech Stack</h4>
+                  <div class="case-tech-tags">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Chart.js</span>
+                    <span class="tech-tag">Web Speech API</span>
+                    <span class="tech-tag">Groq API</span>
+                  </div>
+                </div>
+
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-check-circle highlight"></i> Key Features</h4>
+                  <ul class="feature-checklist">
+                    <li><i class="fas fa-check"></i> User authentication &amp; secure session management</li>
+                    <li><i class="fas fa-check"></i> Expense CRUD operations &amp; monthly budget tracking</li>
+                    <li><i class="fas fa-check"></i> Interactive analytics charts (Chart.js) and calendar tracking</li>
+                    <li><i class="fas fa-check"></i> Exportable CSV and PDF financial summary reports</li>
+                    <li><i class="fas fa-check"></i> Natural-language AI expense assistant via Groq API</li>
+                    <li><i class="fas fa-check"></i> Voice command interaction powered by Web Speech API</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Architecture Flow Diagram for NOVA -->
+            <div class="case-architecture glass-sm">
+              <div class="arch-header">
+                <i class="fas fa-project-diagram highlight"></i>
+                <span>SYSTEM ARCHITECTURE &amp; DATA FLOW</span>
+              </div>
+
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-user"></i>
+                    <span class="step-name">USER</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fab fa-react"></i>
+                    <span class="step-name">REACT FRONTEND</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-server"></i>
+                    <span class="step-name">FLASK REST API</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box highlight-box">
+                    <i class="fas fa-database"></i>
+                    <span class="step-name">MYSQL DATABASE</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- AI Flow Branch -->
+              <div class="ai-flow-branch">
+                <div class="ai-branch-indicator">
+                  <span class="branch-label">AI ASSISTANT SUBSYSTEM</span>
+                </div>
+                <div class="flow-diagram ai-diagram">
+                  <div class="flow-step">
+                    <div class="step-box">
+                      <i class="fas fa-microphone"></i>
+                      <span class="step-name">VOICE / TEXT INPUT</span>
+                    </div>
+                  </div>
+                  <div class="flow-connector">
+                    <span class="flow-line"></span>
+                    <span class="flow-pulse"></span>
+                    <i class="fas fa-chevron-right flow-arrow"></i>
+                  </div>
+                  <div class="flow-step">
+                    <div class="step-box">
+                      <i class="fas fa-robot"></i>
+                      <span class="step-name">NOVA ENGINE</span>
+                    </div>
+                  </div>
+                  <div class="flow-connector">
+                    <span class="flow-line"></span>
+                    <span class="flow-pulse"></span>
+                    <i class="fas fa-chevron-right flow-arrow"></i>
+                  </div>
+                  <div class="flow-step">
+                    <div class="step-box highlight-box">
+                      <i class="fas fa-microchip"></i>
+                      <span class="step-name">GROQ API (LPU)</span>
+                    </div>
+                  </div>
+                  <div class="flow-connector">
+                    <span class="flow-line"></span>
+                    <span class="flow-pulse"></span>
+                    <i class="fas fa-chevron-right flow-arrow"></i>
+                  </div>
+                  <div class="flow-step">
+                    <div class="step-box">
+                      <i class="fas fa-chart-pie"></i>
+                      <span class="step-name">AI SPENDING ANALYSIS</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Actions -->
+            <div class="case-actions">
+              <a href="https://github.com/akankshavishwasrao3000/Expense-Tracker" target="_blank" rel="noopener noreferrer" class="btn btn-amber">
+                <i class="fab fa-github"></i>
+                <span>View Source on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: RAMESH BUSINESS WEBSITE -->
+          <article class="project-case glass reveal" id="project-ramesh">
+            <div class="case-header">
+              <div class="case-badge-row">
+                <span class="case-client-badge"><i class="fas fa-briefcase"></i> REAL-WORLD BUSINESS SYSTEM</span>
+                <span class="case-number">02</span>
+              </div>
+              <h3 class="case-title">Ramesh Business Website</h3>
+              <p class="case-subtitle">
+                End-to-End Business Automation &amp; Repair Service Management Platform
+              </p>
+            </div>
+
+            <div class="case-body">
+              <!-- Visual Mockup Column -->
+              <div class="case-visual">
+                <div class="browser-chrome">
+                  <div class="chrome-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-yellow"></span>
+                    <span class="dot-green"></span>
+                  </div>
+                  <span class="chrome-address">ramesh-kitchen-mixer-service.app // orders</span>
+                </div>
+                <div class="visual-img-wrap">
+                  <img src="assets/ramesh.png" alt="Ramesh Kitchen Mixer Service Business Management portal" class="case-img" loading="lazy" width="600" height="340" />
+                </div>
+              </div>
+
+              <!-- Details Column -->
+              <div class="case-details">
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-bullseye highlight"></i> Problem Statement</h4>
+                  <p class="detail-desc">
+                    Built for a real local kitchen mixer repair and appliance sales business. The platform modernized traditional paper logs into an automated system with digital customer intake, order progress tracking, WhatsApp notifications, and 24/7 rule-based chatbot assistance.
+                  </p>
+                </div>
+
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-code highlight"></i> Tech Stack</h4>
+                  <div class="case-tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Django</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Bootstrap</span>
+                  </div>
+                </div>
+
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-check-circle highlight"></i> Key Features</h4>
+                  <ul class="feature-checklist">
+                    <li><i class="fas fa-check"></i> Customer management &amp; repair service request intake</li>
+                    <li><i class="fas fa-check"></i> Real-time repair order tracking with status updates</li>
+                    <li><i class="fas fa-check"></i> Role-based authentication &amp; custom administrative dashboard</li>
+                    <li><i class="fas fa-check"></i> Automated WhatsApp notifications for customer status alerts</li>
+                    <li><i class="fas fa-check"></i> Automated rule-based customer chatbot for immediate support</li>
+                    <li><i class="fas fa-check"></i> Business workflow &amp; relational database management</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Architecture Flow Diagram for Ramesh -->
+            <div class="case-architecture glass-sm">
+              <div class="arch-header">
+                <i class="fas fa-project-diagram highlight"></i>
+                <span>SYSTEM ARCHITECTURE &amp; DATA FLOW</span>
+              </div>
+
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-users"></i>
+                    <span class="step-name">CUSTOMER</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-desktop"></i>
+                    <span class="step-name">WEBSITE / PORTAL</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fab fa-python"></i>
+                    <span class="step-name">DJANGO CORE</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box highlight-box">
+                    <i class="fas fa-database"></i>
+                    <span class="step-name">MYSQL DB</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-user-shield"></i>
+                    <span class="step-name">ADMIN WORKFLOW</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Actions -->
+            <div class="case-actions">
+              <a href="https://github.com/akankshavishwasrao3000/Ramesh-Kitchen-Mixer-service" target="_blank" rel="noopener noreferrer" class="btn btn-amber">
+                <i class="fab fa-github"></i>
+                <span>View Source on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: AI TRAVEL PLANNER -->
+          <article class="project-case glass reveal" id="project-travel">
+            <div class="case-header">
+              <div class="case-badge-row">
+                <span class="case-ai-badge"><i class="fas fa-route"></i> AI ITINERARY GENERATOR</span>
+                <span class="case-number">03</span>
+              </div>
+              <h3 class="case-title">AI Travel Planner for Students</h3>
+              <p class="case-subtitle">
+                Budget-Conscious Travel Itinerary Planner Powered by Generative AI
+              </p>
+            </div>
+
+            <div class="case-body">
+              <!-- Visual Mockup Column -->
+              <div class="case-visual">
+                <div class="browser-chrome">
+                  <div class="chrome-dots">
+                    <span class="dot-red"></span>
+                    <span class="dot-yellow"></span>
+                    <span class="dot-green"></span>
+                  </div>
+                  <span class="chrome-address">ai-travel-planner.streamlit.app</span>
+                </div>
+                <div class="visual-img-wrap">
+                  <img src="assets/ai-travel-planner.png" alt="AI Travel Planner for Students web application" class="case-img" loading="lazy" width="600" height="340" />
+                </div>
+              </div>
+
+              <!-- Details Column -->
+              <div class="case-details">
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-bullseye highlight"></i> Problem Statement</h4>
+                  <p class="detail-desc">
+                    Travel planning for students often involves fragmented budgeting and unverified recommendations. This app generates tailored, day-by-day travel itineraries optimized for student budgets, complete with destination guides, safety tips, and instant PDF download.
+                  </p>
+                </div>
+
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-code highlight"></i> Tech Stack</h4>
+                  <div class="case-tech-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Streamlit</span>
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">OpenRouter API</span>
+                    <span class="tech-tag">FPDF</span>
+                  </div>
+                </div>
+
+                <div class="detail-section">
+                  <h4 class="detail-heading"><i class="fas fa-check-circle highlight"></i> Key Features</h4>
+                  <ul class="feature-checklist">
+                    <li><i class="fas fa-check"></i> Personalized day-by-day travel itineraries for students</li>
+                    <li><i class="fas fa-check"></i> Strict budget-aware trip planning and accommodation advice</li>
+                    <li><i class="fas fa-check"></i> Generative AI integration via OpenRouter API</li>
+                    <li><i class="fas fa-check"></i> Automated formatted PDF itinerary generation with FPDF</li>
+                    <li><i class="fas fa-check"></i> Comprehensive input validation and structured prompting</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Architecture Flow Diagram for Travel Planner -->
+            <div class="case-architecture glass-sm">
+              <div class="arch-header">
+                <i class="fas fa-project-diagram highlight"></i>
+                <span>SYSTEM ARCHITECTURE &amp; DATA FLOW</span>
+              </div>
+
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-pen"></i>
+                    <span class="step-name">STUDENT INPUT</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-window-maximize"></i>
+                    <span class="step-name">STREAMLIT UI</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box highlight-box">
+                    <i class="fas fa-network-wired"></i>
+                    <span class="step-name">OPENROUTER API</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span class="step-name">AI TRAVEL PLAN</span>
+                  </div>
+                </div>
+                <div class="flow-connector">
+                  <span class="flow-line"></span>
+                  <span class="flow-pulse"></span>
+                  <i class="fas fa-chevron-right flow-arrow"></i>
+                </div>
+                <div class="flow-step">
+                  <div class="step-box">
+                    <i class="fas fa-file-pdf"></i>
+                    <span class="step-name">PDF REPORT (FPDF)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Actions -->
+            <div class="case-actions">
+              <a href="https://github.com/akankshavishwasrao3000/AI-Travel-Planner" target="_blank" rel="noopener noreferrer" class="btn btn-amber">
+                <i class="fab fa-github"></i>
+                <span>View Source on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- SCENE 05 — EXPERIENCE                              -->
+    <!-- ================================================== -->
+    <section id="experience" class="scene experience-scene" aria-label="Experience Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">04</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 05 // PROFESSIONAL TRACK</span>
+            <h2>WORK <span class="highlight">EXPERIENCE</span></h2>
+          </div>
+        </div>
+
+        <p class="section-intro reveal">
+          Chronological progression of hands-on internship experience in Python full-stack engineering, backend systems, and applied AI.
+        </p>
+
+        <!-- Vertical Timeline with Scroll Progress Line -->
+        <div class="timeline-container">
+          <div class="timeline-progress-track">
+            <div class="timeline-progress-fill" id="timeline-progress-fill"></div>
+          </div>
+
+          <div class="timeline-entries">
+            <!-- Experience 01 -->
+            <div class="timeline-item reveal">
+              <div class="timeline-marker">
+                <span class="marker-dot"></span>
+              </div>
+              <div class="timeline-content glass">
+                <div class="timeline-meta">
+                  <span class="timeline-period highlight"><i class="far fa-calendar-alt"></i> Mar 2026 – Aug 2026</span>
+                  <span class="timeline-badge intern">Internship</span>
+                </div>
+                <h3 class="timeline-role">Python Full Stack Developer Intern</h3>
+                <span class="timeline-company">Linkcode Technologies Pvt. Ltd.</span>
+                <p class="timeline-desc">
+                  Building and maintaining full-stack web applications, architecting backend REST API endpoints, designing relational database models, and integrating client-side interfaces with robust server logic.
+                </p>
+                <div class="timeline-tags">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>REST APIs</span>
+                  <span>MySQL</span>
+                  <span>Frontend Integration</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience 02 -->
+            <div class="timeline-item reveal">
+              <div class="timeline-marker">
+                <span class="marker-dot"></span>
+              </div>
+              <div class="timeline-content glass">
+                <div class="timeline-meta">
+                  <span class="timeline-period highlight"><i class="far fa-calendar-alt"></i> Jan 2026 – Feb 2026</span>
+                  <span class="timeline-badge intern">Internship</span>
+                </div>
+                <h3 class="timeline-role">AI &amp; ML Intern</h3>
+                <span class="timeline-company">Edunet Foundation / IBM SkillsBuild in collaboration with AICTE</span>
+                <p class="timeline-desc">
+                  Completed applied training covering foundational Artificial Intelligence and Machine Learning concepts, data preprocessing pipelines, and practical implementation using IBM cloud development tools.
+                </p>
+                <div class="timeline-tags">
+                  <span>AI/ML Fundamentals</span>
+                  <span>IBM SkillsBuild</span>
+                  <span>Data Preprocessing</span>
+                  <span>AI Workflows</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience 03 -->
+            <div class="timeline-item reveal">
+              <div class="timeline-marker">
+                <span class="marker-dot"></span>
+              </div>
+              <div class="timeline-content glass">
+                <div class="timeline-meta">
+                  <span class="timeline-period highlight"><i class="far fa-calendar-alt"></i> Dec 2024 – Jan 2025</span>
+                  <span class="timeline-badge intern">Internship</span>
+                </div>
+                <h3 class="timeline-role">Python Developer Intern</h3>
+                <span class="timeline-company">Main Flow Services and Technologies Pvt. Ltd.</span>
+                <p class="timeline-desc">
+                  Developed modular Python scripts, wrote core backend algorithms, handled data manipulation tasks, and strengthened fundamental programming and software debugging practices in a team setting.
+                </p>
+                <div class="timeline-tags">
+                  <span>Python</span>
+                  <span>Backend Logic</span>
+                  <span>Data Structures</span>
+                  <span>Algorithms</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- SCENE 06 — EDUCATION                               -->
+    <!-- ================================================== -->
+    <section id="education" class="scene education-scene" aria-label="Education Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">05</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 06 // ACADEMIC FOUNDATION</span>
+            <h2><span class="highlight">EDUCATION</span></h2>
+          </div>
+        </div>
+
+        <div class="edu-card-wrapper">
+          <div class="edu-main-card glass reveal">
+            <div class="edu-card-header">
+              <div class="edu-icon-badge">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="edu-card-title-group">
+                <div class="edu-period-badge">
+                  <i class="far fa-calendar-alt"></i>
+                  <span>2022 – 2026</span>
+                </div>
+                <h3 class="edu-degree">Bachelor of Engineering — Computer Engineering</h3>
+                <p class="edu-college">
+                  Sahyadri Valley College of Engineering &amp; Technology, Rajuri, Pune
+                </p>
+              </div>
+            </div>
+
+            <div class="edu-grade-row">
+              <div class="grade-pill">
+                <i class="fas fa-award highlight"></i>
+                <span>First Class with Distinction</span>
+              </div>
+            </div>
+
+            <p class="edu-summary">
+              Studying foundational computer science principles alongside practical full-stack development. Coursework emphasizes algorithms, database management, software engineering methodologies, web architectures, and AI systems.
+            </p>
+
+            <div class="edu-focus-areas">
+              <span class="focus-title">KEY FOCUS AREAS:</span>
+              <div class="focus-tags">
+                <span>Data Structures</span>
+                <span>Database Management (DBMS)</span>
+                <span>RESTful Web Services</span>
+                <span>Object-Oriented Programming</span>
+                <span>Operating Systems</span>
+                <span>Software Engineering</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- SCENE 07 — GITHUB / DEVELOPMENT JOURNEY             -->
+    <!-- ================================================== -->
+    <section id="github-section" class="scene github-scene" aria-label="GitHub Development Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">06</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 07 // CODE &amp; OPEN SOURCE</span>
+            <h2>DEVELOPMENT <span class="highlight">JOURNEY</span></h2>
+          </div>
+        </div>
+
+        <div class="github-container glass reveal">
+          <div class="github-top-row">
+            <div class="github-ident">
+              <i class="fab fa-github github-logo-icon"></i>
+              <div>
+                <h3 class="github-handle">akankshavishwasrao3000</h3>
+                <p class="github-bio-text">
+                  Building practical web applications, backend services, and AI integrations with Python.
+                </p>
+              </div>
+            </div>
+
+            <a href="https://github.com/akankshavishwasrao3000" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fab fa-github"></i>
+              <span>Visit GitHub Profile</span>
+            </a>
+          </div>
+
+          <div class="github-repo-grid">
+            <!-- Repo 01 -->
+            <a href="https://github.com/akankshavishwasrao3000/Expense-Tracker" target="_blank" rel="noopener noreferrer" class="repo-card glass-sm">
+              <div class="repo-header">
+                <i class="fas fa-book-bookmark repo-icon"></i>
+                <span class="repo-title">Expense-Tracker</span>
+                <i class="fas fa-arrow-up-right-from-square repo-ext"></i>
+              </div>
+              <p class="repo-description">
+                AI-based expense tracking system with Flask REST API, React UI, Chart.js analytics, and Groq chatbot assistant.
+              </p>
+              <div class="repo-meta">
+                <span class="repo-lang"><span class="lang-dot python"></span> Python / React</span>
+                <span class="repo-tag">AI Chatbot</span>
+              </div>
+            </a>
+
+            <!-- Repo 02 -->
+            <a href="https://github.com/akankshavishwasrao3000/Ramesh-Kitchen-Mixer-service" target="_blank" rel="noopener noreferrer" class="repo-card glass-sm">
+              <div class="repo-header">
+                <i class="fas fa-book-bookmark repo-icon"></i>
+                <span class="repo-title">Ramesh-Kitchen-Mixer-service</span>
+                <i class="fas fa-arrow-up-right-from-square repo-ext"></i>
+              </div>
+              <p class="repo-description">
+                Full-stack business automation system built with Django and MySQL for customer tracking and automated order updates.
+              </p>
+              <div class="repo-meta">
+                <span class="repo-lang"><span class="lang-dot django"></span> Django</span>
+                <span class="repo-tag">Business Automation</span>
+              </div>
+            </a>
+
+            <!-- Repo 03 -->
+            <a href="https://github.com/akankshavishwasrao3000/AI-Travel-Planner" target="_blank" rel="noopener noreferrer" class="repo-card glass-sm">
+              <div class="repo-header">
+                <i class="fas fa-book-bookmark repo-icon"></i>
+                <span class="repo-title">AI-Travel-Planner</span>
+                <i class="fas fa-arrow-up-right-from-square repo-ext"></i>
+              </div>
+              <p class="repo-description">
+                Student travel itinerary generator built with Streamlit and OpenRouter Generative AI API with PDF generation.
+              </p>
+              <div class="repo-meta">
+                <span class="repo-lang"><span class="lang-dot python"></span> Python</span>
+                <span class="repo-tag">Generative AI</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================== -->
+    <!-- SCENE 08 — CONTACT                                 -->
+    <!-- ================================================== -->
+    <section id="contact" class="scene contact-scene" aria-label="Contact Scene">
+      <div class="container">
+        <div class="scene-header reveal">
+          <div class="scene-number">07</div>
+          <div class="scene-title-wrap">
+            <span class="scene-subtitle">SCENE 08 // CLOSING SCENE</span>
+            <h2>LET'S <span class="highlight">CONNECT</span></h2>
+          </div>
+        </div>
+
+        <div class="contact-box glass reveal">
+          <div class="contact-avatar-wrap">
+            <div class="contact-avatar-glow" aria-hidden="true"></div>
+            <img src="assets/profile.jpeg" alt="Akanksha Vishwasrao" class="contact-avatar" width="100" height="100" />
+          </div>
+
+          <h3 class="contact-name">Akanksha Vishwasrao</h3>
+          <span class="contact-role-tag">Python Full Stack Developer</span>
+
+          <p class="contact-prompt">
+            I am currently open to junior and entry-level Python Full Stack Developer roles, backend engineering opportunities, and collaborative software projects. Feel free to reach out directly.
+          </p>
+
+          <div class="contact-action-list">
+            <!-- Email Primary -->
+            <div class="email-copy-container">
+              <a href="mailto:akankshavishwasrao3000@gmail.com" class="btn btn-amber contact-btn" aria-label="Send email">
+                <i class="fas fa-envelope"></i>
+                <span class="email-text">akankshavishwasrao3000@gmail.com</span>
+              </a>
+              <button type="button" class="btn-copy" id="btn-copy-email" aria-label="Copy email address to clipboard" title="Copy email address">
+                <i class="far fa-copy"></i>
+                <span class="copy-tooltip" id="copy-tooltip">Copy</span>
+              </button>
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-social-row">
+              <a href="https://www.linkedin.com/in/akanksha-vishwasrao-3722b7343/" target="_blank" rel="noopener noreferrer" class="btn btn-outline contact-social-btn">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/akankshavishwasrao3000" target="_blank" rel="noopener noreferrer" class="btn btn-outline contact-social-btn">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================== -->
+  <!-- FOOTER                                             -->
+  <!-- ================================================== -->
   <footer>
-    <p>Designed & built by <span class="highlight">Akanksha Vishwasrao</span> · 2026</p>
-    <p class="footer-sub">Python Developer · AI Enthusiast · Problem Solver</p>
+    <div class="container footer-container">
+      <div class="footer-left">
+        <p class="footer-brand">
+          <span class="highlight">Akanksha Ramesh Vishwasrao</span> · Python Full Stack Developer
+        </p>
+        <p class="footer-sub">
+          Built with semantic HTML5, modern CSS3, and Vanilla JavaScript.
+        </p>
+      </div>
+      <div class="footer-right">
+        <span class="footer-year">&copy; 2026 · All Rights Reserved</span>
+      </div>
+    </div>
   </footer>
 
-  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top of page">
+    <i class="fas fa-arrow-up"></i>
+  </button>
 
+  <!-- Vanilla JavaScript -->
   <script src="script.js"></script>
 </body>
 </html>
